@@ -15,6 +15,7 @@
 
 ## Затыки и вопросы
 Получил ответ на вопросы от преподавателя 
+
 Когда залил на github он сломал последний пункт, а если через чек то все работает 
 <img width="1865" height="961" alt="image" src="https://github.com/user-attachments/assets/92c6aa9a-3fc4-4405-8fab-7d9e1f0e8c53" />
 
