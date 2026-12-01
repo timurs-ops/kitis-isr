@@ -4,7 +4,7 @@
 > Без отчёта шаг не принимается.
 
 - Ссылка на Pages: https://timurs-ops.github.io/kitis-isr/
-- Ссылка на папку шага в репозитории: https://github.com/timurs-ops/kitis-isr/tree/main/steps/step-02-html
+- Ссылка на папку шага в репозитории: https://github.com/timurs-ops/kitis-isr/tree/main/steps/step-02-css
 - Автопроверка: N / M (прогнал check.html, число честное)
 
 ## Что сделано
