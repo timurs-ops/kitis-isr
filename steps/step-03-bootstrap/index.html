@@ -4,13 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Шаг 3 · Неделя на Bootstrap</title>
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
 <!-- TODO 1: скачай bootstrap.min.css в vendor/ и подключи ЛОКАЛЬНО:
 <link rel="stylesheet" href="vendor/bootstrap.min.css"> -->
 <!-- TODO 2: скопируй свой style.css из шага 2 и подключи ПОСЛЕ bootstrap:
 <link rel="stylesheet" href="style.css"> -->
 </head>
 <body>
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <span class="navbar-brand">КИТиС · Расписание</span>
+  </div>
+</nav>
 
+<ul class="nav nav-pills">
+  <li class="nav-item"><a class="nav-link active" href="#">Пн</a></li>
+  <li class="nav-item"><a class="nav-link active" href="#">Вт</a></li>
+  <li class="nav-item"><a class="nav-link active" href="#">Ср</a></li>
+  <li class="nav-item"><a class="nav-link active" href="#">Чт</a></li>
+  <li class="nav-item"><a class="nav-link active" href="#">Пт</a></li>
+  <li class="nav-item"><a class="nav-link active" href="#">Сб</a></li>
+  
+</ul>
 <!-- TODO 3: шапка
 <nav class="navbar navbar-dark bg-dark">
   <div class="container-fluid">
@@ -27,6 +43,92 @@
 <main class="container">
   <h1 class="my-3">ИСр24-1 · 16–22 ноября 2026</h1>
 
+<div class="row g-3">
+  <div class="col-12 col-md-6 col-xl-4 day-card">
+   <h2>Понедельник, 16 ноября</h2>
+   <div class="lesson-card" style="--subject-color:#c4b478">
+  <span class="lesson-num">1</span>
+    <div class="lesson-body">
+      <div class="lesson-subject">К 08:30–09:00 Разговоры о важном (203, Шевченко П.С.) · 1 09:10–10:30 и 2 10:40–12:00 Графический дизайн и мультимедиа (403, Морылёв К.С.)</div>
+      <div class="lesson-meta"></div>
+    </div>
+</div>
+</div>
+
+  <div class="col-12 col-md-6 col-xl-4 day-card">
+  <h2>Вторинк, 17 ноября</h2>
+  <div class="lesson-card" style="--subject-color:#c478c2">
+  <span class="lesson-num">2</span>
+   <div class="lesson-body">
+    <div class="lesson-subject">1–2 Безопасность жизнедеятельности (201, Котельников А.М.) 08:30–10:00 и 10:10–11:40</div>
+    <div class="lesson-meta"></div>
+   </div>
+</div>
+</div>
+
+  <div class="col-12 col-md-6 col-xl-4 day-card">
+  <h2>Среда, 18 ноября</h2>
+  <div class="lesson-card" style="--subject-color:#78b5c4">
+  <span class="lesson-num">3</span>
+   <div class="lesson-body">
+    <div class="lesson-subject">1 Графический дизайн (403) · 2 Экономика отрасли (109м, Брускина Н.И.) · 3 Физическая культура (Сп. зал 3, Чертищев В.А.)</div>
+    <div class="lesson-meta"></div>
+   </div>
+</div>
+</div>
+
+  <div class="col-12 col-md-6 col-xl-4 day-card">
+  <h2>Четверг, 19 ноября</h2>
+  <div class="lesson-card" style="--subject-color:#78b5c4">
+  <span class="lesson-num">4</span>
+   <div class="lesson-body">
+    <div class="lesson-subject">1–3 Проектирование и разработка веб-приложений (Дистант, Громов Р.И.) · 4 Иностранный язык в проф. деятельности (112, Краснощекова В.В.)</div>
+    <div class="lesson-meta"></div>
+   </div>
+</div>
+</div>
+
+  <div class="col-12 col-md-6 col-xl-4 day-card">
+  <h2>Пятница, 20 ноября</h2>
+  <div class="lesson-card" style="--subject-color:#78b5c4">
+  <span class="lesson-num">5</span>
+   <div class="lesson-body">
+    <div class="lesson-subject">4–6 Проектирование и разработка веб-приложений (Дистант, Громов Р.И.), 13:50–15:20, 15:30–17:00, 17:10–18:40</div>
+    <div class="lesson-meta"></div>
+   </div>
+</div>
+</div>
+
+  <div class="col-12 col-md-6 col-xl-4 day-card">
+  <h2>Субота, 21 ноября</h2>
+  <div class="lesson-card" style="--subject-color:#78b5c4">
+  <span class="lesson-num">6</span>
+   <div class="lesson-body">
+    <div class="lesson-subject">1–3 Учебная практика 08 (403, Морылёв К.С.)</div>
+    <div class="lesson-meta"></div>
+   </div>
+</div>
+</div>
+</div>
+
+
+<table class="table">
+  <thead>
+        <tr>
+          <th>Пара</th>
+          <th>Начало</th>
+          <th>Конец</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td><time>08:30</time></td><td><time>10:00</time></td></tr>
+        <tr><td>2</td><td><time>10:10</time></td><td><time>11:40</time></td></tr>
+        <tr><td>3</td><td><time>12:10</time></td><td><time>13:40</time></td></tr>
+        <tr><td>4</td><td><time>13:50</time></td><td><time>15:20</time></td></tr>
+        <tr><td>5</td><td><time>15:30</time></td><td><time>17:00</time></td></tr>
+        <tr><td>6</td><td><time>17:10</time></td><td><time>18:40</time></td></tr>
+      </tbody>
+</table>
   <!-- TODO 5: сетка недели
   <div class="row g-3">
     <div class="col-12 col-md-6 col-xl-4 day-card">
