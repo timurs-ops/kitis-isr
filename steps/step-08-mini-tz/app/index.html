@@ -1,1 +1,127 @@
-
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бронирование аудиторий КИТиС</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Бронирование аудиторий</h1>
+    
+    <!-- Экран авторизации (показывается, если не вошёл) -->
+    <div id="auth-screen">
+      <section>
+        <h2>Вход</h2>
+        <form id="login-form" novalidate>
+          <label>E-mail
+            <input id="login-email" type="email" autocomplete="email" required>
+          </label>
+          <label>Пароль
+            <input id="login-password" type="password" autocomplete="current-password" required>
+          </label>
+          <button type="submit">Войти</button>
+          <p id="login-error" class="field-error"></p>
+        </form>
+      </section>
+      
+      <section>
+        <h2>Регистрация</h2>
+        <form id="reg-form" novalidate>
+          <label>ФИО
+            <input id="fio" name="fio" type="text" placeholder="Иванов Иван Иванович" autocomplete="name">
+          </label>
+          <span class="field-error" data-error-for="fio"></span>
+          
+          <label>Телефон
+            <input id="phone" name="phone" type="tel" placeholder="+7(___)___-__-__" autocomplete="tel">
+          </label>
+          <span class="field-error" data-error-for="phone"></span>
+          
+          <label>E-mail
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+          </label>
+          <span class="field-error" data-error-for="email"></span>
+          
+          <label>Пароль
+            <input id="password" name="password" type="password" autocomplete="new-password">
+          </label>
+          <span class="field-error" data-error-for="password"></span>
+          
+          <label>Повтори пароль
+            <input id="password2" name="password2" type="password" autocomplete="new-password">
+          </label>
+          <span class="field-error" data-error-for="password2"></span>
+          
+          <button type="submit">Зарегистрироваться</button>
+          <p id="reg-success" class="success"></p>
+        </form>
+      </section>
+    </div>
+    
+    <!-- Главное приложение (скрыто по умолчанию) -->
+    <div id="app-screen" hidden>
+      <div class="header">
+        <div class="user-info">
+          <span id="user-name"></span>
+          <span id="user-role" class="role-badge"></span>
+        </div>
+        <button id="logout-btn" class="btn-secondary">Выйти</button>
+      </div>
+      
+      <!-- Для студента: форма заявки -->
+      <section id="student-form-section">
+        <h2>Новая заявка</h2>
+        <form id="booking-form" novalidate>
+          <label>Аудитория
+            <select id="room" required>
+              <option value="">— выберите —</option>
+              <option value="104">104</option>
+              <option value="105">105</option>
+              <option value="201">201</option>
+              <option value="403">403</option>
+              <option value="109м">109м</option>
+            </select>
+          </label>
+          <span class="field-error" data-error-for="room"></span>
+          
+          <label>Дата
+            <input id="booking-date" type="date" required>
+          </label>
+          <span class="field-error" data-error-for="date"></span>
+          
+          <label>Пара
+            <select id="pair" required>
+              <option value="">— выберите —</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+          </label>
+          <span class="field-error" data-error-for="pair"></span>
+          
+          <label>Цель
+            <textarea id="goal" rows="3" required></textarea>
+          </label>
+          <span class="field-error" data-error-for="goal"></span>
+          
+          <button type="submit">Создать заявку</button>
+          <p id="booking-success" class="success"></p>
+        </form>
+      </section>
+      
+      <!-- Список заявок -->
+      <section id="bookings-section">
+        <h2 id="bookings-title">Мои заявки</h2>
+        <div id="bookings-list"></div>
+      </section>
+    </div>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>
